@@ -4,7 +4,7 @@ Personal AI coding agent skills and stack standards, installable via [`skills`](
 
 ## Included Skills
 
-- **`grill-me`** / **`grilling`** (from `mattpocock/skills`) — Relentless interview to sharpen a plan or design.
+- **`grill-me`** — One-by-one interactive interview to sharpen a plan or design.
 - **`prototype`** (from `mattpocock/skills`) — Build throwaway prototypes fast to test logic or UI.
 - **`tech-stack`** — Personal defaults for Web, Design, Animations, iOS, and Desktop (Tauri).
 
