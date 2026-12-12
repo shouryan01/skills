@@ -34,6 +34,13 @@
   npx skills add juliusbrussee/caveman --skill caveman
   ```
 
+## Tech Stack Standards to Finalize (Decide Once)
+- Fill in `skills/tech-stack/references/web.md`
+- Fill in `skills/tech-stack/references/design.md`
+- Fill in `skills/tech-stack/references/animations.md`
+- Fill in `skills/tech-stack/references/ios.md`
+- Fill in `skills/tech-stack/references/desktop-tauri.md`
+
 ## Custom Skills to Build Later
 - `pick-design` — Generates 3–4 live visual directions and locks the winner into `DESIGN.md`.
 - `web-design` — Unified anti-AI-slop web design + Emil-style motion rules.
