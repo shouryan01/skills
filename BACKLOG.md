@@ -14,6 +14,12 @@
   npx skills add mattpocock/skills --skill diagnosing-bugs
   ```
 
+## Browser QA & Verification
+- **`vercel-labs/agent-browser@agent-browser`** — Headless browser automation so the agent can inspect and verify running UIs (1.9M installs).
+  ```bash
+  npx skills add vercel-labs/agent-browser --skill agent-browser
+  ```
+
 ## Writing & Concise Output
 - **`backnotprop/pstack@unslop`** — Cuts AI writing tells from prose/docs/copy (invoke explicitly with `/unslop`).
   ```bash
