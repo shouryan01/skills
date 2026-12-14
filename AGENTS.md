@@ -16,4 +16,9 @@
 ## Repo Layout
 - `skills/` — installable agent skills (`<name>/SKILL.md`)
 - `skills/tech-stack/references/` — personal stack standards (Web, Design, Animations, iOS, Desktop/Tauri)
+- `TASKS.md` — active agent work queue (`- [ ]` / `- [x]`)
 - `BACKLOG.md` — skills and ideas to try later
+
+## Task Tracking
+- Track active multi-step work in `TASKS.md` using `- [ ]` and `- [x]` checkboxes.
+- Update `TASKS.md` as you start and finish each task.
