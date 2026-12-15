@@ -20,5 +20,8 @@
 - `BACKLOG.md` — skills and ideas to try later
 
 ## Task Tracking
-- Track active multi-step work in `TASKS.md` using `- [ ]` and `- [x]` checkboxes.
+- Treat `TASKS.md` as the single source of truth for multi-step work.
+- Do not start work that is not in `TASKS.md`.
+- Write explicit, testable steps in `TASKS.md` using `- [ ]` and `- [x]` checkboxes, and get approval before editing code.
 - Update `TASKS.md` as you start and finish each task.
+- Verify completed tasks by running tests or `git diff` against `TASKS.md`.
