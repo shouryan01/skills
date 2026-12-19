@@ -1,14 +1,11 @@
 # Personal Agent Skills
 
-Personal AI coding agent skills and stack standards, installable via [`skills`](https://github.com/vercel-labs/skills) ([skills.sh](https://skills.sh)).
+Personal AI coding agent skills, installable via [`skills`](https://github.com/vercel-labs/skills) ([skills.sh](https://skills.sh)).
 
 ## Included Skills
 
-- **`grill-me`** — Stress-test a plan in rounds of related questions. Adapted from [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md).
+- **`grill-me`** — Stress-test a plan, decision, or idea one question at a time using the interactive question tool (with plain-text fallback). Adapted from [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md).
 - **`prototype`** (from `mattpocock/skills`) — Build throwaway prototypes fast to test logic or UI.
-- **`tech-stack`** — Personal defaults for Web, Design, Animations, iOS, and Desktop (Tauri).
-
-See [BACKLOG.md](BACKLOG.md) for skills queued to try next and [AGENTS.md](AGENTS.md) for output rules.
 
 ## Installing
 

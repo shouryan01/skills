@@ -3,28 +3,16 @@ name: grill-me
 description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
 ---
 
-Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
+Interview the user relentlessly until you reach a shared understanding. Map the problem as a **design tree**: every decision branches into the decisions that hang off it.
 
-Work the tree in **rounds**. The **frontier** is every decision whose prerequisites are already settled: the questions you can ask _now_ without guessing at answers you haven't heard yet. Ask the whole frontier in one round: number each question and give your recommended answer. Then wait for the user's answers before the next round.
+Walk down each branch **one question at a time**:
 
-Format a round like so:
+- Use your built-in interactive question tool (`ask_question`, `AskUserQuestion`, or equivalent) to ask one focused question at a time.
+- Put your recommended answer first and mark it clearly as recommended.
+- If the current agent has no interactive question tool, ask one plain-text question at a time with your recommended answer stated clearly.
+- Do not use emojis (no question-mark or arrow emojis).
+- Wait for the user's answer before asking the next question. Each answer reshapes the tree and determines what to ask next.
 
-```
-❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+Finding **facts** is your job, never the user's. If a question can be answered by reading files, checking git, or inspecting the environment, look it up yourself (or dispatch a subagent with a fresh context window) instead of asking the user. Only put **decisions** to the user.
 
-➡️ <your recommended answer>
-
----
-
-❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
-
-➡️ <your recommended answer>
-```
-
-Word each question so "yes" accepts your recommended answer.
-
-Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
-
-Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
-
-The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
+The session is done when every branch of the design tree is visited, every fact is looked up, and nothing is left silently assumed. Summarize the settled decisions and confirm shared understanding. Do not act on it until the user confirms.
