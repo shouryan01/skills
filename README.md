@@ -4,9 +4,9 @@ Personal AI coding agent skills, installable via [`skills`](https://github.com/v
 
 ## Included Skills
 
-- **`grill-me`** — Stress-test a plan, decision, or idea one question at a time using the interactive question tool (with plain-text fallback). Adapted from [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md).
-- **`to-spec`** — Turn the current conversation into a structured spec saved to the spec folder, with no interview.
-- **`prototype`** (from `mattpocock/skills`) — Build throwaway prototypes fast to test logic or UI.
+- [**`grill-me`**](skills/grill-me/SKILL.md) — Stress-test a plan, decision, or idea one question at a time using the interactive question tool (with plain-text fallback). Adapted from [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md).
+- [**`to-spec`**](skills/to-spec/SKILL.md) — Turn the current conversation into a structured spec saved to the spec folder, with no interview.
+- [**`prototype`**](skills/prototype/SKILL.md) (from `mattpocock/skills`) — Build throwaway prototypes fast to test logic or UI.
 
 ## Installing
 
