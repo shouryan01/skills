@@ -16,7 +16,11 @@ Check with the user that these seams match their expectations.
 
 3. Write the spec using the template below, then save it to the spec folder.
 
+4. After the spec is implemented, delete the spec file from the spec folder.
+
 <spec-template>
+
+> Delete this spec file after it is implemented.
 
 ## Problem Statement
 
